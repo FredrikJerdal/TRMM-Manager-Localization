@@ -145,6 +145,24 @@
         }
       }
     },
+    "agents.cache.showingCachedFormat" : {
+      "comment" : "Banner shown when the agent list came from an offline cache instead of a live fetch, with the timestamp it was saved",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Showing cached data from %1$@"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Viser bufrede data fra %1$@"
+          }
+        }
+      }
+    },
     "agents.checks.count.multipleFormat" : {
       "comment" : "Pluralized count label for checks.",
       "extractionState" : "manual",
@@ -465,6 +483,42 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Avbryting av forespørselen stopper ikke kommandoen hvis den allerede kjører på agenten."
+          }
+        }
+      }
+    },
+    "agents.command.confirm.messageFormat" : {
+      "comment" : "Message for the send-command confirmation alert, showing the exact command that will run",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This will run:\n\n%1$@"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dette vil kjøre:\n\n%1$@"
+          }
+        }
+      }
+    },
+    "agents.command.confirm.title" : {
+      "comment" : "Title for the send-command confirmation alert",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Send Command?"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Send kommando?"
           }
         }
       }
@@ -1419,6 +1473,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Oppetid"
+          }
+        }
+      }
+    },
+    "agents.instanceSwitcher.accessibility" : {
+      "comment" : "Accessibility label for the toolbar quick-switcher between configured server instances",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Switch Instance"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bytt instans"
           }
         }
       }
@@ -2912,6 +2984,60 @@
         }
       }
     },
+    "agents.search.clear.accessibility" : {
+      "comment" : "Accessibility label for the button that clears the agent search field",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Clear Search"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tøm søk"
+          }
+        }
+      }
+    },
+    "agents.search.close.accessibility" : {
+      "comment" : "Accessibility label for the button that closes agent search",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Close Search"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lukk søk"
+          }
+        }
+      }
+    },
+    "agents.search.open.accessibility" : {
+      "comment" : "Accessibility label for the button that opens agent search",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Search Agents"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Søk i agenter"
+          }
+        }
+      }
+    },
     "agents.services.action.restart" : {
       "comment" : "Label for restart action in services menu.",
       "extractionState" : "manual",
@@ -3160,6 +3286,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Kan ikke kontakte agenten"
+          }
+        }
+      }
+    },
+    "agents.settings.accessibility" : {
+      "comment" : "Accessibility label for the toolbar button that opens Settings",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Settings"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Innstillinger"
           }
         }
       }
@@ -3628,6 +3772,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Mac"
+          }
+        }
+      }
+    },
+    "agents.sort.menu.accessibilityFormat" : {
+      "comment" : "Accessibility label for the sort menu, stating the current sort option",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sort: %1$@"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sorter: %1$@"
           }
         }
       }
@@ -4364,6 +4526,19 @@
         }
       }
     },
+    "Category" : {
+      "comment" : "A label for the category of a log entry.",
+      "extractionState" : "stale",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kategori"
+          }
+        }
+      }
+    },
     "Checking signing token…" : {
       "localizations" : {
         "en" : {
@@ -4382,6 +4557,7 @@
     },
     "Clear Selection" : {
       "comment" : "A button that clears the selection of a client.",
+      "extractionState" : "stale",
       "isCommentAutoGenerated" : true,
       "localizations" : {
         "en" : {
@@ -5467,6 +5643,24 @@
         }
       }
     },
+    "common.searchPlaceholder" : {
+      "comment" : "Generic placeholder text for a search field",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Search"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Søk"
+          }
+        }
+      }
+    },
     "common.unknown" : {
       "comment" : "Placeholder for unknown values.",
       "extractionState" : "manual",
@@ -5521,6 +5715,24 @@
         }
       }
     },
+    "connection.apiKeyMissingRefresh" : {
+      "comment" : "Shown when the active instance has no API key configured",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No API key configured for this instance. Refresh is unavailable until you add one."
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ingen API-nøkkel konfigurert for denne instansen. Oppdatering er ikke tilgjengelig før du legger til en."
+          }
+        }
+      }
+    },
     "connection.endpoint.alert.help" : {
       "comment" : "Button label to open the API endpoint documentation.",
       "extractionState" : "manual",
@@ -5571,6 +5783,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Bruk API-endepunktet"
+          }
+        }
+      }
+    },
+    "connection.offline.message" : {
+      "comment" : "Friendlier error shown instead of a raw network error when the device appears to have no connectivity",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "You appear to be offline. Check your connection and try again."
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Du ser ut til å være frakoblet. Sjekk tilkoblingen og prøv igjen."
           }
         }
       }
@@ -5661,6 +5891,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Tilkobling"
+          }
+        }
+      }
+    },
+    "connection.updateCredentials" : {
+      "comment" : "Button to open Settings and add missing credentials",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Update Credentials"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Oppdater legitimasjon"
           }
         }
       }
@@ -6022,6 +6270,7 @@
     },
     "Diagnostics" : {
       "comment" : "A button that triggers a view to export and share the app's diagnostics log.",
+      "extractionState" : "stale",
       "isCommentAutoGenerated" : true,
       "localizations" : {
         "en" : {
@@ -6318,6 +6567,7 @@
       }
     },
     "Export diagnostics log? It may include sensitive information." : {
+      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -6490,6 +6740,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Velg hvor du skal distribuere"
+          }
+        }
+      }
+    },
+    "installer.destination.clearSelection" : {
+      "comment" : "Button to clear the current client/site selection in the picker sheet",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Clear Selection"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fjern valg"
           }
         }
       }
@@ -6956,6 +7224,7 @@
       }
     },
     "Loading audit logs…" : {
+      "extractionState" : "stale",
       "localizations" : {
         "nb" : {
           "stringUnit" : {
@@ -7067,6 +7336,600 @@
         }
       }
     },
+    "logs.clearConfirm.title" : {
+      "comment" : "Confirmation dialog title when clearing all in-app logs",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Clear all logs?"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tøm alle logger?"
+          }
+        }
+      }
+    },
+    "logs.detail.category" : {
+      "comment" : "Category field label in log detail screen",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Category"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kategori"
+          }
+        }
+      }
+    },
+    "logs.detail.httpRequestSection" : {
+      "comment" : "HTTP request section header in log detail screen",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "HTTP Request"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "HTTP-forespørsel"
+          }
+        }
+      }
+    },
+    "logs.detail.level" : {
+      "comment" : "Level field label in log detail screen",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Level"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nivå"
+          }
+        }
+      }
+    },
+    "logs.detail.message" : {
+      "comment" : "Message section header in log detail screen",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Message"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Melding"
+          }
+        }
+      }
+    },
+    "logs.detail.method" : {
+      "comment" : "HTTP method field label in log detail screen",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Method"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Metode"
+          }
+        }
+      }
+    },
+    "logs.detail.navigationTitle" : {
+      "comment" : "Navigation title for the log detail screen",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Log Detail"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Loggdetaljer"
+          }
+        }
+      }
+    },
+    "logs.detail.nearbyLogs" : {
+      "comment" : "Nearby logs section header in log detail screen",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nearby Logs"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nærliggende logger"
+          }
+        }
+      }
+    },
+    "logs.detail.nearbyLogsFooter" : {
+      "comment" : "Footer explaining the nearby logs section",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Other activity recorded right before and after this entry, regardless of the current filter."
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Annen aktivitet registrert like før og etter denne oppføringen, uavhengig av gjeldende filter."
+          }
+        }
+      }
+    },
+    "logs.detail.path" : {
+      "comment" : "HTTP path field label in log detail screen",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Path"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sti"
+          }
+        }
+      }
+    },
+    "logs.detail.requestBody" : {
+      "comment" : "Request body section header in log detail screen",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Request Body"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Forespørselsinnhold"
+          }
+        }
+      }
+    },
+    "logs.detail.responseBody" : {
+      "comment" : "Response body section header in log detail screen",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Response Body"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Svarinnhold"
+          }
+        }
+      }
+    },
+    "logs.detail.source" : {
+      "comment" : "Source field label in log detail screen",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Source"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kilde"
+          }
+        }
+      }
+    },
+    "logs.detail.statusCode" : {
+      "comment" : "HTTP status code field label in log detail screen",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Status Code"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Statuskode"
+          }
+        }
+      }
+    },
+    "logs.detail.time" : {
+      "comment" : "Time field label in log detail screen",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Time"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tidspunkt"
+          }
+        }
+      }
+    },
+    "logs.emptyState.activityWillAppear" : {
+      "comment" : "Empty state description for App Logs/API Calls tabs with no entries yet",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Activity will appear here as you use the app."
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aktivitet vises her etter hvert som du bruker appen."
+          }
+        }
+      }
+    },
+    "logs.emptyState.noCrashesRecorded" : {
+      "comment" : "Empty state description for the Crashes tab with no entries",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No crashes recorded."
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ingen krasj registrert."
+          }
+        }
+      }
+    },
+    "logs.emptyState.noCrashesTitle" : {
+      "comment" : "Empty state title for the Crashes tab",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No Crashes"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ingen krasj"
+          }
+        }
+      }
+    },
+    "logs.emptyState.noLogsAtLevel" : {
+      "comment" : "Empty state description shown when a minimum level filter hides all entries",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No logs at this level."
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ingen logger på dette nivået."
+          }
+        }
+      }
+    },
+    "logs.emptyState.noLogsTitle" : {
+      "comment" : "Empty state title for the API Calls/App Logs tabs",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No Logs"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ingen logger"
+          }
+        }
+      }
+    },
+    "logs.emptyState.noSearchResults" : {
+      "comment" : "Empty state description shown when a message search hides all entries",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No logs match your search."
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ingen logger samsvarer med søket."
+          }
+        }
+      }
+    },
+    "logs.level.debug" : {
+      "comment" : "Log level label: debug",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Debug"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Feilsøking"
+          }
+        }
+      }
+    },
+    "logs.level.error" : {
+      "comment" : "Log level label: error",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Error"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Feil"
+          }
+        }
+      }
+    },
+    "logs.level.info" : {
+      "comment" : "Log level label: info",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Info"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Info"
+          }
+        }
+      }
+    },
+    "logs.level.warning" : {
+      "comment" : "Log level label: warning",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Warning"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Advarsel"
+          }
+        }
+      }
+    },
+    "logs.menu.clearLogs" : {
+      "comment" : "Clear logs button label in the logs screen menu",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Clear Logs"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tøm logger"
+          }
+        }
+      }
+    },
+    "logs.menu.export" : {
+      "comment" : "Export button label in the logs screen menu",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Export"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eksporter"
+          }
+        }
+      }
+    },
+    "logs.menu.minimumLevel" : {
+      "comment" : "Minimum level filter label in the logs screen menu",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Minimum Level"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Minimumsnivå"
+          }
+        }
+      }
+    },
+    "logs.navigationTitle" : {
+      "comment" : "Navigation title for the in-app logs screen",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Logs"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Logger"
+          }
+        }
+      }
+    },
+    "logs.search.prompt" : {
+      "comment" : "Placeholder text for the log message search field",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Search logs"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Søk i logger"
+          }
+        }
+      }
+    },
+    "logs.source.apiCalls" : {
+      "comment" : "Logs tab label for raw HTTP request/response traffic",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "API Calls"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "API-kall"
+          }
+        }
+      }
+    },
+    "logs.source.appLogs" : {
+      "comment" : "Logs tab label for general app activity",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "App Logs"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Applogger"
+          }
+        }
+      }
+    },
+    "logs.source.crashes" : {
+      "comment" : "Logs tab label for crash reports",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Crashes"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Krasj"
+          }
+        }
+      }
+    },
     "New Deployment" : {
       "comment" : "A button that triggers a sheet to create a new deployment.",
       "extractionState" : "manual",
@@ -7164,6 +8027,10 @@
         }
       }
     },
+    "No audit logs match your search." : {
+      "comment" : "A message displayed when there are no audit logs that match the user's search.",
+      "isCommentAutoGenerated" : true
+    },
     "No clients available. Verify your permissions or refresh." : {
       "localizations" : {
         "en" : {
@@ -7198,6 +8065,7 @@
     },
     "No diagnostics log available." : {
       "comment" : "A message displayed when there is no diagnostics log to share.",
+      "extractionState" : "stale",
       "isCommentAutoGenerated" : true,
       "localizations" : {
         "en" : {
@@ -7465,6 +8333,7 @@
     },
     "Press and hold the title to export diagnostics." : {
       "comment" : "A description below the hero card, instructing the user to press and hold the title to export diagnostics.",
+      "extractionState" : "stale",
       "isCommentAutoGenerated" : true,
       "localizations" : {
         "en" : {
@@ -7785,6 +8654,7 @@
       }
     },
     "Running script…" : {
+      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -7832,6 +8702,60 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Konfigurasjon"
+          }
+        }
+      }
+    },
+    "runScript.confirm.confirmLabel" : {
+      "comment" : "Confirm button label for the run-script confirmation alert",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Run"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kjør"
+          }
+        }
+      }
+    },
+    "runScript.confirm.messageFormat" : {
+      "comment" : "Message for the run-script confirmation alert, naming the target agent",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This will run on %1$@."
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dette vil kjøre på %1$@."
+          }
+        }
+      }
+    },
+    "runScript.confirm.titleFormat" : {
+      "comment" : "Title for the run-script confirmation alert, naming the script",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Run \"%1$@\"?"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kjøre «%1$@»?"
           }
         }
       }
@@ -9757,6 +10681,10 @@
         }
       }
     },
+    "Search action, message, or site" : {
+      "comment" : "A placeholder for a search field.",
+      "isCommentAutoGenerated" : true
+    },
     "Search hostname, OS, or description" : {
       "comment" : "A placeholder text for a text field that allows users to search through a list of agents based on their hostname, operating system, or description.",
       "isCommentAutoGenerated" : true,
@@ -11622,6 +12550,24 @@
         }
       }
     },
+    "settings.instances.menu.accessibility" : {
+      "comment" : "Accessibility label for the per-instance options menu button",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Instance Options"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Instansvalg"
+          }
+        }
+      }
+    },
     "settings.instances.setActive" : {
       "comment" : "Menu item to set instance active",
       "extractionState" : "manual",
@@ -11852,6 +12798,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Brukerveiledning"
+          }
+        }
+      }
+    },
+    "settings.resources.reportBug" : {
+      "comment" : "Report a bug link label in resources section",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Report a Bug"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rapporter en feil"
           }
         }
       }
@@ -12332,6 +13296,24 @@
         }
       }
     },
+    "settings.viewLogs" : {
+      "comment" : "View in-app logs button label in preferences section",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "View Logs"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Se logger"
+          }
+        }
+      }
+    },
     "Shell: %@ • Timeout: %llds" : {
       "localizations" : {
         "en" : {
@@ -12419,6 +13401,19 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Trykk for å endre"
+          }
+        }
+      }
+    },
+    "Time" : {
+      "comment" : "A label for the time of a log entry.",
+      "extractionState" : "stale",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tid"
           }
         }
       }
@@ -12824,6 +13819,7 @@
     },
     "Working…" : {
       "comment" : "A message indicating that an action is currently being processed.",
+      "extractionState" : "stale",
       "isCommentAutoGenerated" : true,
       "localizations" : {
         "en" : {
